@@ -1,0 +1,15 @@
+# Core Scientific Computing
+numpy
+scipy
+# Visualization
+matplotlib
+plotly
+
+# Web Interface
+gradio
+
+# API Integration
+requests
+urllib3
+pillow
+pydantic
